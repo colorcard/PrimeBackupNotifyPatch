@@ -1,0 +1,26 @@
+prime_backup:
+  command:
+    test_notify:
+      disabled: 通知未启用或未配置推送地址
+      sending: 正在发送测试通知（事件：{}）...
+      endpoint_success: '✓ {} - 成功 (耗时: {})'
+      endpoint_failed: '✗ {} - 失败: {}'
+      summary: '总计: {}/{} 个端点成功, 总耗时: {}'
+
+  notification:
+    content:
+      title: 'Prime Backup 通知 {} {}'
+      fields:
+        event: 事件
+        task: 任务
+        status: 状态
+        backup: 备份
+        date: 日期
+        comment: 备注
+        creator: 创建者
+        operator: 操作者
+        source: 来源
+        files: 文件
+        cost: 耗时
+        message: 消息
+        error: 错误

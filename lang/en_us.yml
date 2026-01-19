@@ -1,0 +1,26 @@
+prime_backup:
+  command:
+    test_notify:
+      disabled: Notification is disabled or no endpoint configured
+      sending: 'Sending test notification (event: {})...'
+      endpoint_success: '✓ {} - Success (took: {})'
+      endpoint_failed: '✗ {} - Failed: {}'
+      summary: 'Summary: {}/{} endpoints succeeded, total time: {}'
+
+  notification:
+    content:
+      title: 'Prime Backup Notify {} {}'
+      fields:
+        event: Event
+        task: Task
+        status: Status
+        backup: Backup
+        date: Date
+        comment: Comment
+        creator: Creator
+        operator: Operator
+        source: Source
+        files: Files
+        cost: Cost
+        message: Message
+        error: Error

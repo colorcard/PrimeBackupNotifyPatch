@@ -1,0 +1,20 @@
+{
+  "id": "prime_backup_notify_patch",
+  "version": "0.1.0",
+  "name": "Prime Backup Notify Patch (Monkeypatch)",
+  "description": {
+    "en_us": "Monkeypatch plugin that backports PrimeBackupNotify changes onto Prime Backup",
+    "zh_cn": "以 monkeypatch 方式将 PrimeBackupNotify 的改动回植到 Prime Backup 的补丁插件"
+  },
+  "author": [
+    "colorcard"
+  ],
+  "dependencies": {
+    "mcdreforged": ">=2.12.0",
+    "prime_backup": "1.12.0"
+  },
+  "entrypoint": "prime_backup_notify_patch",
+  "resources": [
+    "lang"
+  ]
+}
